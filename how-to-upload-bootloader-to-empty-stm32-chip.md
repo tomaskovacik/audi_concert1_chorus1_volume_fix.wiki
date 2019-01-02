@@ -12,23 +12,23 @@ connect stlink SWD to module, so this pins: 5V, GND, SWDIO, SWCLK
 
 then you need openocd, first uninstall one installed from repository(in case using linux) apt purge openocd for example, then:
 
-```git clone git://repo.or.cz/openocd.git
+`git clone git://repo.or.cz/openocd.git`
 
-cd openocd
+`cd openocd`
 
-sudo apt-get install make libtool pkg-config autoconf automake texinfo libusb-1.0-0-dev
+`sudo apt-get install make libtool pkg-config autoconf automake texinfo libusb-1.0-0-dev`
 
-./bootstrap
+`./bootstrap`
 
-./configure
+`./configure`
 
-make
+`make`
 
-sudo make install```
+`sudo make install`
 
 for actual flashing bootloader you can use this command:
 
-```openocd -f /usr/local/share/openocd/scripts/interface/stlink.cfg -f /usr/local/share/openocd/scripts/target/stm32f1x.cfg -c init -c 'reset halt' -c 'flash write_image erase /home/nail/Downloads/generic_boot20_pc13.bin 0x8000000;reset run'```
+`openocd -f /usr/local/share/openocd/scripts/interface/stlink.cfg -f /usr/local/share/openocd/scripts/target/stm32f1x.cfg -c init -c 'reset halt' -c 'flash write_image erase /home/nail/Downloads/generic_boot20_pc13.bin 0x8000000;reset run'`
 
 
 When stm32 has stm32duino bootloader flashed, connect it to USB and serial device should be recognized, then standard upload in arduino IDE will upload firmware for volume fix.
