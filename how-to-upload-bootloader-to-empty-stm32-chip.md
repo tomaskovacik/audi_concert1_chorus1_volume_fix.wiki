@@ -35,7 +35,5 @@ openocd -f /usr/local/share/openocd/scripts/interface/stlink.cfg -f /usr/local/s
 ```
 
 
-When stm32 has stm32duino bootloader flashed, connect it to USB and serial device should be recognized, then standard upload in arduino IDE will upload firmware for volume fix.
-
-Module has USB exposed so updating module with new version of SW is without problem.
+When stm32 has stm32duino bootloader flashed, connect it to USB (module has USB pins exposed) and serial device should be recognized, then use upload in arduino IDE to flash firmware for volume fix to module.
 
