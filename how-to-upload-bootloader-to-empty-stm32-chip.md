@@ -12,13 +12,19 @@ connect stlink SWD to module, so this pins: 5V, GND, SWDIO, SWCLK
 
 then you need openocd, first uninstall one installed from repository(in case using linux) apt purge openocd for example, then:
 
-`git clone git://repo.or.cz/openocd.git`
-`cd openocd`
-`sudo apt-get install make libtool pkg-config autoconf automake texinfo libusb-1.0-0-dev`
-`./bootstrap`
-`./configure`
-`make`
-`sudo make install`
+`git clone git://repo.or.cz/openocd.git
+
+cd openocd
+
+sudo apt-get install make libtool pkg-config autoconf automake texinfo libusb-1.0-0-dev
+
+./bootstrap
+
+./configure
+
+make
+
+sudo make install`
 
 for actual flashing bootloader you can use this command:
 
