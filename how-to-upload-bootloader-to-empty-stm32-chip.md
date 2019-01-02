@@ -6,5 +6,5 @@ You need stlink (cheap one for 2$ from ebay will do, I try blackmagic probe on b
 
 Second option is buy bluepill from china, put bootloader for stm32duino on int, flash sketch from arduino IDE and then use  chip from bluepil board in this module. 
 
-Module hase serial exposed so updating module with new version of SW is without problem
+Module hase USB exposed so updating module with new version of SW is without problem
 
