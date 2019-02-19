@@ -193,22 +193,112 @@ TR02
 
 comunication for 2B adress (using https://github.com/rricharz/i2c-sniffer-100kBaud-Arduino-Mega THX!)
 
+but this output is strange, did not correlate with picture above (logic analyzer output on i2c, when are data transfered to 2B device) 
+
 this is in CD mode, on chorus radio (hacked, should not be problem ... )
 
 CD1 TR68 -> pressing button "FR"  -> CD1 TR67
-
+```
 Dev=55 W Data=02 42 10 2A*
 Dev=55 W Data=08 42*13*
 Dev=2B W Data=46 3A 00 25 
 Dev=2B W Data=D4 00*33*00 00 41 25 
 Dev=2B W Data=D6 00 28*7F*00 36 2A*
 Dev=55 W Data=08 42*13*
+```
 
 CD1 TR67 -> pressing button "FR"  -> CD1 TR66
-
+```
 Dev=55 W Data=02 42 10 25 
 Dev=2B W Data=46 3A 00 2A*
 Dev=55 W Data=08 42*13*
 Dev=2B W Data=D4 00*33 00 00 40*
 Dev=2B W Data=D6 00 28*7F*00 36 2A*
 Dev=55 W Data=08 42*13*
+```
+
+CD1 TR01 -> CD1 TR02
+```
+Dev=55 W Data=02 42*10*
+Dev=2B W Data=46 3A 00 2A*
+Dev=55 W Data=08 42*13*
+Dev=2B W Data=D4 00*01 00 00 16*
+Dev=2B W Data=D6 00 28*7F*00 36 2A*
+Dev=55 W Data=08 42*13*
+```
+
+CD1 TR02 -> CD1 TR03
+```
+Dev=55 W Data=02 42*10*
+Dev=55 W Data=08 42*13*
+Dev=2B W Data=46 3A 00 25 
+Dev=2B W Data=D4 00*01*00 00 17 25 
+Dev=2B W Data=D6 00 28*7F*00 36 2A*
+Dev=55 W Data=08 42*13*
+Dev=2B W Data=46 38 06
+```
+
+CD1 TR03 -> CD1 TR02
+```
+Dev=55 W Data=02 42 10 2A*
+Dev=55 W Data=08 42*13*
+Dev=2B W Data=46 3A 00 25 
+Dev=2B W Data=D4 00*01 00 00 16*
+Dev=2B W Data=D6 00 28*7F*00 36 2A*
+Dev=55 W Data=08 42*13*
+Dev=2B W Data=46 38 06
+```
+
+CD1 TR01 -> CD2 TR01 -> CD3 TR01 -> CD4 TR01 -> CD5 TR01 -> CD6 TR01
+```
+Dev=55 W Data=02 61 37 2A*
+Dev=55 W Data=08 42*13*
+Dev=2B W Data=46 3A 00 25 
+Dev=2B W Data=D4 01 00*00 1C 2A*
+Dev=55 W Data=08 42*13*
+Dev=2B W Data=46 38 06 25 
+Dev=2B W Data=D6 00 08 7F*00 15*
+Dev=55 W Data=08 42*13*
+
+Dev=2B W Data=D6 00 18 7F*00 25*
+Dev=55 W Data=08 42*13*
+
+Dev=2B W Data=46 3A 00 25 
+Dev=2B W Data=D4 01*00*00 0A 19 2A*
+Dev=55 W Data=08 42*13*
+Dev=2B W Data=46 38 06 25 
+Dev=2B W Data=D6 00 08 7F*00 15*
+Dev=55 W Data=08 42*13*
+
+Dev=2B W Data=D6 00 18 7F*00 25*
+Dev=55 W Data=08 42*13*
+
+Dev=2B W Data=46 3A 00 25 
+Dev=2B W Data=D4 02 00*00 11 20*
+Dev=55 W Data=08 42*13*
+Dev=2B W Data=46 38 06 25 
+Dev=2B W Data=D6 00 08 7F*00 15*
+Dev=55 W Data=08 42*13*
+
+Dev=2B W Data=D6 00 18 7F*00 25*
+Dev=55 W Data=08 42*13*
+
+Dev=55 W Data=08 42*13*
+Dev=2B W Data=46 3A 00 25 
+Dev=2B W Data=D4 02*00*00 11 21 2A*
+Dev=55 W Data=08 42*13*
+Dev=2B W Data=46 38 06 25 
+Dev=2B W Data=D6 00 08 7F*00 15*
+Dev=55 W Data=08 42*13*
+
+Dev=2B W Data=D6 00 18 7F*00 25*
+Dev=55 W Data=08 42*13*
+
+Dev=55 W Data=08 42*13*
+Dev=2B W Data=46 3A 00 25 
+Dev=2B W Data=D4 02*00*00 11 21 2A*
+Dev=55 W Data=08 42*13*
+Dev=2B W Data=46 38 06 25 
+Dev=2B W Data=D6 00 08 7F*00 15*
+Dev=55 W Data=08 42*13*
+```
