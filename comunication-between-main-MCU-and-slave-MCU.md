@@ -136,3 +136,62 @@ FM1-2
 A4 45 55 52 4F 50 41 20 32 4C 
 8 82 24
 ```
+
+
+CD01
+
+TR01
+
+```
+8 85 27 
+2 8D 29 
+8 85 27 
+8 85 27
+```
+
+CD06
+
+TR01
+
+```
+8 85 27 
+2 C6 62 
+8 85 27 
+```
+
+CD02
+
+TR01
+
+```
+8 85 27 
+2 C2 6E 
+8 85 27 
+```
+
+CD02
+
+TR01
+
+```
+CD02
+
+TR02
+
+```
+8 85 27 
+2 85 21  << probably only ACK of some sort for change of track goes UP/RIGHT
+8 85 27
+``` 
+```
+8 85 27 
+2 84 20 << probably only ACK of some sort for change of track goes DOWN/LEFT
+8 85 27
+```
+
+
+
+comunication for 2B adress:
+
+
+```
