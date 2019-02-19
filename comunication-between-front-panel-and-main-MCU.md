@@ -12,7 +12,7 @@ d1 = data
 
 d2 = clock
 
-meaning of bytes can be understand after looking at source code:
+meaning of bytes can be understand after looking at source code of functions decoding button push and display data:
 ```c
 void decode_display_data(uint8_t _data[howmanybytesinpacket]) {
   //  if(_data[1] == 0x13) Serial.println(_data[2],BIN); //debug
@@ -273,5 +273,106 @@ void decode_display_data(uint8_t _data[howmanybytesinpacket]) {
       {
         dump = 1;
       }
+}
+```
+
+```c
+void decode_button_push(uint8_t data) {
+  // Serial.print(data,HEX);
+  switch (data) {
+    case 0x01:
+      Serial.println(F(" 1"));
+      break;
+    case 0x02:
+      Serial.println(F(" 2"));
+      break;
+    case 0x03:
+      Serial.println(F(" 3"));
+      break;
+    case 0x04:
+      Serial.println(F(" 4"));
+      break;
+    case 0x05:
+      Serial.println(F(" 5"));
+      break;
+    case 0x06:
+      Serial.println(F(" 6"));
+      break;
+    case 0x07:
+      Serial.println(F(" seek > "));
+      break;
+    case 0x08:
+      Serial.println(F(" TP"));
+      break;
+    case 0x09:
+      Serial.println(F(" RDS"));
+      break;
+    case 0x0A:
+      Serial.println(F(" CPS"));
+      break;
+    case 0x0B:
+      Serial.println(F(" MODE"));
+      break;
+    case 0x0C:
+      Serial.println(F(" RD(ranodm ? )"));
+      break;
+    case 0x0D:
+      Serial.println(F(" << "));
+      break;
+    case 0x0E:
+      Serial.println(F(" FAD"));
+      break;
+    case 0x0F:
+      Serial.println(F(" BALANCE"));
+      break;
+    case 0x10:
+      Serial.println(F(" BASS"));
+      break;
+    case 0x11:
+      Serial.println(F(" AM"));
+      break;
+    case 0x12:
+      Serial.println(F(" Dolby"));
+      break;
+    case 0x13:
+      Serial.println(F(" >>"));
+      break;
+    case 0x14:
+      Serial.println(F(" TREB"));
+      break;
+    case 0x15:
+      Serial.println(F(" AS"));
+      break;
+    case 0x16:
+      Serial.println(F(" SCAN"));
+      break;
+    case 0x17:
+      Serial.println(F(" FM"));
+      break;
+    case 0x18:
+      Serial.println(F(" Seek < "));
+      break;
+    case 0x19:
+      Serial.println(F(" REV"));
+      break;
+    case 0x86:
+      Serial.println(F(" Knob + "));
+      break;
+    case 0x88:
+      Serial.println(F(" Knob - "));
+      break;
+    case 0x1E:
+      Serial.println(F(" Code in (TP + RDS)"));
+      break;
+    case 0x1F:
+      Serial.println(F("eject"));
+      break;
+    case 0x21:
+      Serial.println(F("button release"));
+      break;
+    default:
+      Serial.print(F(" uknown")); Serial.println(data, HEX);
+      break;
+  }
 }
 ```
