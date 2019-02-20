@@ -50,6 +50,14 @@ slave to master:
 
 here is i2c dump for 0x55 slave:
 
+frequency packet:
+
+82 C9 1A FF  for 107.6MHz:
+
+0xC9 = 201 (875+201)/10 = 107,6
+
+
+
 FIS is showing : 
 
 
