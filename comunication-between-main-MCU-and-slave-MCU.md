@@ -49,25 +49,34 @@ slave to master:
 ![slave to master](slave_to_master_i2c.png)
 
 
-freq mode:
+Show frequency:
+```
 8 81 23 
-
-frequency packet:
-
-82 C9 1A FF  for 107.6MHz:
-
+```
+Actual frequency packet:
+```
+82 C9 1A FF
+/*
+for 107.6MHz:
 0xC9 = 201 (875+201)/10 = 107,6
 0x1A = memory 1
 0xFF = crc? or somehthing ..?
+*/
+```
 
-
-text mode:
+Show text:
+```
 8 82 24 //text mode
-A4 52 41 44 49 4F 5F 46 4D 6F  //RADIO FM
+A4 52 41 44 49 4F 5F 46 4D 6F
+/* RADIO FM 
+0x6F = some sort of crc?
+*/
+```
 
 cd mode:
+```
 8 85 27
-
+```
 
 here is i2c dump for 0x55 slave:
 
