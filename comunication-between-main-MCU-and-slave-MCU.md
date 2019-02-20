@@ -55,8 +55,8 @@ frequency packet:
 82 C9 1A FF  for 107.6MHz:
 
 0xC9 = 201 (875+201)/10 = 107,6
-
-
+0x1A = memory 1
+0xFF = crc? or somehthing ..?
 
 FIS is showing : 
 
@@ -102,7 +102,7 @@ A4 52 41 44 49 4F 5F 46 4D 6F
 
 FM1-5
 ```
-82 23 5A 99 
+82 23 5A 99 //875+35=910/10=91,0 // memory position 5
 8 81 23 
 82 23 5A 99 
 8 81 23 
@@ -137,12 +137,14 @@ A4 52 41 44 49 4F 5F 46 4D 6F
 EUROPA 2
 
 FM1-2
+
+(pref: 104.8Mhz)
 ```
 8 81 23 
-82 AD 2A E3 
-8 81 23 
+82 AD 2A E3 //875+173=1048/10=104.7 memory 2
+8 81 23 //clear?
 A4 45 55 52 4F 50 41 20 32 4C 
-8 82 24
+8 82 24 
 ```
 
 
