@@ -48,7 +48,9 @@ slave to master:
 
 ![slave to master](slave_to_master_i2c.png)
 
-here is i2c dump for 0x55 slave:
+
+freq mode:
+8 81 23 
 
 frequency packet:
 
@@ -57,6 +59,17 @@ frequency packet:
 0xC9 = 201 (875+201)/10 = 107,6
 0x1A = memory 1
 0xFF = crc? or somehthing ..?
+
+
+text mode:
+8 82 24 //text mode
+A4 52 41 44 49 4F 5F 46 4D 6F  //RADIO FM
+
+cd mode:
+8 85 27
+
+
+here is i2c dump for 0x55 slave:
 
 FIS is showing : 
 
@@ -142,7 +155,7 @@ FM1-2
 ```
 8 81 23 
 82 AD 2A E3 //875+173=1048/10=104.7 memory 2
-8 81 23 //clear?
+8 81 23 
 A4 45 55 52 4F 50 41 20 32 4C 
 8 82 24 
 ```
