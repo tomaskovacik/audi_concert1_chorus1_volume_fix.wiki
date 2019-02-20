@@ -67,6 +67,10 @@ for 107.6MHz:
 Show text:
 ```
 8 82 24 //text mode
+```
+
+Actual packet with ascii data:
+```
 A4 52 41 44 49 4F 5F 46 4D 6F
 /* RADIO FM 
 0x6F = some sort of crc?
