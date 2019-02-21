@@ -1,36 +1,8 @@
 I2C comunication, slave address is 0x55
 
-snifed by this code for stm32:
+here is sketch (work in progress) which sniff communication between MCUs currently sniffing work only for 0x55, not if slave send something to master, probably need some sort of HW hack ... 
 
-```c
-#include <Wire_slave.h> //wireslave for stm32, there is no single lib for slave/master
-
-#define I2C_7BITADDR 0x55
-const byte MY_ADDRESS = I2C_7BITADDR;
-
-void setup() {
-  // put your setup code here, to run once:
-  Wire.begin (MY_ADDRESS);
-  Wire.onReceive (receiveEvent);
-  Serial.begin(115200);
-}
-
-void loop() {
-  // put your main code here, to run repeatedly:
-
-}
-
-void receiveEvent (int howMany)
-{
-  //Serial.print(F("grabing i2c: wdp: ")); Serial.print(wdp);// Serial.print(F(" howmany: "); Serial.println(howMany);
-  for (uint8_t i = 0; i < howMany; i++) {
-
-    Serial.print(Wire.read(),HEX);
-    Serial.print(" ");
-  }
-Serial.println();
-}  // end of receiveEvent
-```
+[sketch to grab and decode data](https://github.com/tomaskovacik/arduino/tree/master/stm32_i2c_slave55)
 
 sniffed comunication:
 
