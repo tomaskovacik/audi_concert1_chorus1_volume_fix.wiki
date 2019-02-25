@@ -1,3 +1,5 @@
+Page where I put my notes about comunication between main MCU and slave MCU on audi concert1 chorus1 radios made by Blaupunkt
+
 I2C comunication, slave address is 0x55
 
 here is sketch (work in progress) which sniff communication between MCUs currently sniffing work only for 0x55, not if slave send something to master, probably need some sort of HW hack ... 
