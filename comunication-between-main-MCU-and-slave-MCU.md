@@ -183,7 +183,7 @@ CD02
 
 TR01
 
-```
+
 CD02
 
 TR02
@@ -193,6 +193,7 @@ TR02
 2 85 21  << probably only ACK of some sort for change of track goes UP/RIGHT
 8 85 27
 ``` 
+
 ```
 8 85 27 
 2 84 20 << probably only ACK of some sort for change of track goes DOWN/LEFT
