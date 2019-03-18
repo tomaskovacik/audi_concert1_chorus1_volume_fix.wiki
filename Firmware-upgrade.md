@@ -20,9 +20,7 @@
 
  - try compile downloaded software, hit left icon  or in menu select `Sketch` -> `Verify/Compile` or use Ctrl+R. After successful compile arduino will write simple "Done compiling." and in lower status window will be no error messages, just white text, no orange text.
 
-![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/arduino_test_compile.png)
-
- - select port in menu `Tools` -> `Port` -> `_DEVICE_ (Maple Mini)` 
+![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/arduino_test_compile.png) 
 
 # Connecting to computer
 
@@ -35,3 +33,13 @@ Unfortunetlly D+ and D- are swapped so direct connection of female USB-A connect
 You can solder USB cable directly to module, or use long dupont male terminal for temporary connection:
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/20190313_184959.jpg)
+
+# Uploading new firmware
+
+ Connect module to computer (module can stay in radio, just disconnect radio from car wiring)
+
+ New device (serial port) should be created on computer, select this port for upload in arduino menu `Tools` -> `Port` -> `*DEVICE* (Maple Mini)`
+
+Then hit upload, second icon in menu or `Sketch` -> `Upload` or use Ctrl+U
+
+![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/arduino_upload.png)
