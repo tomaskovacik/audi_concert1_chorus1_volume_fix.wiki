@@ -46,4 +46,4 @@ Then hit upload, second icon in menu or `Sketch` -> `Upload` or use Ctrl+U
 
 After successful upload, you can disconnect module and test it out. 
 
-If you like to revert to previous version download this source code and use same procedure.
+If you like to revert to previous version download [this source code](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/blob/4796c14f472055f080f250cccaf39e9ffe173761/SW/audi_volume_fix_stm32/audi_volume_fix_stm32.ino) and use same procedure.
