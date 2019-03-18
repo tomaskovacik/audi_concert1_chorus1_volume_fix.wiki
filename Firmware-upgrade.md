@@ -10,19 +10,19 @@
 
  - download current version of software from this repository, [here](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/SW/audi_volume_fix_stm32/audi_volume_fix_stm32.ino) ,save link on your computer as audi_volume_fix_stm32.ino.
 
- - open audi_volume_fix_stm32.ino with arduino, arduino will ask if you like to put in folder, hit OK
+ - open audi_volume_fix_stm32.ino with arduino, arduino will ask if you like to put in folder "audi_volume_fix_stm32", hit OK
 
  ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/question_ard.png)
 
- - then select stm32 generic mcu: menu "Tools -> Board -> under `STM32F1 Boards (STM32duino.com)` select `Generic STM32F103C series`"
+ - then select stm32 generic mcu: menu `Tools` -> `Board` -> under `STM32F1 Boards (STM32duino.com)` select `Generic STM32F103C series`"
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/arduino_select_stm32.png) 
 
- - try compile downloaded software, hit left icon  or  select "Sketch->Verify/Compile" or use Ctrl+R:
+ - try compile downloaded software, hit left icon  or in menu select `Sketch` -> `Verify/Compile` or use Ctrl+R:
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/arduino_test_compile.png)
 
- - select port in menu "Tools -> Port -> port which say Maple Mini"
+ - select port in menu `Tools` -> `Port` -> `_DEVICE_ (Maple Mini)` 
 
 # Connecting to computer
 
