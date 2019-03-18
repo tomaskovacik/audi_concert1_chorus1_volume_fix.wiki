@@ -1,36 +1,10 @@
+Page where I put my notes about comunication between main MCU and slave MCU on audi concert1 chorus1 radios made by Blaupunkt
+
 I2C comunication, slave address is 0x55
 
-snifed by this code for stm32:
+here is sketch (work in progress) which sniff communication between MCUs currently sniffing work only for 0x55, not if slave send something to master, probably need some sort of HW hack ... 
 
-```c
-#include <Wire_slave.h> //wireslave for stm32, there is no single lib for slave/master
-
-#define I2C_7BITADDR 0x55
-const byte MY_ADDRESS = I2C_7BITADDR;
-
-void setup() {
-  // put your setup code here, to run once:
-  Wire.begin (MY_ADDRESS);
-  Wire.onReceive (receiveEvent);
-  Serial.begin(115200);
-}
-
-void loop() {
-  // put your main code here, to run repeatedly:
-
-}
-
-void receiveEvent (int howMany)
-{
-  //Serial.print(F("grabing i2c: wdp: ")); Serial.print(wdp);// Serial.print(F(" howmany: "); Serial.println(howMany);
-  for (uint8_t i = 0; i < howMany; i++) {
-
-    Serial.print(Wire.read(),HEX);
-    Serial.print(" ");
-  }
-Serial.println();
-}  // end of receiveEvent
-```
+[sketch to grab and decode data](https://github.com/tomaskovacik/arduino/tree/master/stm32_i2c_slave55)
 
 sniffed comunication:
 
@@ -47,6 +21,40 @@ master to slave:
 slave to master:
 
 ![slave to master](slave_to_master_i2c.png)
+
+
+Show frequency:
+```
+8 81 23 
+```
+Actual frequency packet:
+```
+82 C9 1A FF
+/*
+for 107.6MHz:
+0xC9 = 201 (875+201)/10 = 107,6
+0x1A = memory 1
+0xFF = crc? or somehthing ..?
+*/
+```
+
+Show text:
+```
+8 82 24 //text mode
+```
+
+Actual packet with ascii data:
+```
+A4 52 41 44 49 4F 5F 46 4D 6F
+/* RADIO FM 
+0x6F = some sort of crc?
+*/
+```
+
+cd mode:
+```
+8 85 27
+```
 
 here is i2c dump for 0x55 slave:
 
@@ -94,7 +102,7 @@ A4 52 41 44 49 4F 5F 46 4D 6F
 
 FM1-5
 ```
-82 23 5A 99 
+82 23 5A 99 //875+35=910/10=91,0 // memory position 5
 8 81 23 
 82 23 5A 99 
 8 81 23 
@@ -129,12 +137,14 @@ A4 52 41 44 49 4F 5F 46 4D 6F
 EUROPA 2
 
 FM1-2
+
+(pref: 104.8Mhz)
 ```
 8 81 23 
-82 AD 2A E3 
+82 AD 2A E3 //875+173=1048/10=104.7 memory 2
 8 81 23 
 A4 45 55 52 4F 50 41 20 32 4C 
-8 82 24
+8 82 24 
 ```
 
 
@@ -173,7 +183,7 @@ CD02
 
 TR01
 
-```
+
 CD02
 
 TR02
@@ -183,6 +193,7 @@ TR02
 2 85 21  << probably only ACK of some sort for change of track goes UP/RIGHT
 8 85 27
 ``` 
+
 ```
 8 85 27 
 2 84 20 << probably only ACK of some sort for change of track goes DOWN/LEFT
@@ -301,4 +312,102 @@ Dev=55 W Data=08 42*13*
 Dev=2B W Data=46 38 06 25 
 Dev=2B W Data=D6 00 08 7F*00 15*
 Dev=55 W Data=08 42*13*
+```
+
+#know packets
+
+55 8 81 23
+```
+0x55 0101 0101
+0x08 0000 1000
+0x81 1000 0001
+0x23 0010 0011
+```
+
+55 8 82 24
+```
+0x55 0101 0101
+0x08 0000 1000
+0x82 1000 0010
+0x24 0010 0100
+```
+55 8 85 27
+```
+0101 0101
+0000 1000
+1000 0101
+0010 0111
+```
+
+55 82 C9 1A FF
+```
+0x55 0101 0101
+0x82 1000 0010
+0xC9 1100 1001
+0x1A 0001 1010
+0xFF 1111 1111
+```
+
+55 82 12 A 38
+```
+0x55 0101 0101
+0x82 1000 0010
+0x12 0001 0010
+0x0A 0000 1010
+0x38 0011 1000
+```
+
+55 82 23 5A 99
+```
+0x55 0101 0101
+0x82 1000 0010
+0x23 0010 0011
+0x5A 0101 1010
+0x99 1001 1001
+```
+55 82 12 6A 98 
+```
+0x55 0101 0101
+0x82 1000 0010
+0x12 0001 0010
+0x6A 0110 1010
+0x98 1001 1000
+```
+
+55 A4 52 41 44 49 4F 5F 46 4D 6F
+```
+0x55 0101 0101
+0xA4 1010 0100
+0x52 0101 0010
+0x41 0100 0001
+0x44 0100 0100
+0x49 0100 1001
+0x4F 0100 1111
+0x5F 0101 1111
+0x46 0100 0110
+0x4D 0100 1100
+0x6F 0110 1111
+```
+
+55 A4 45 55 52 4F 50 41 20 32 4C
+```
+0x55 0101 0101
+0xA4 1010 0100
+0x45 0100 0101
+0x55 0101 0101
+0x52 0101 0010
+0x4F 0100 1111
+0x50 0101 0000
+0x41 0100 0001
+0x20 0010 0000
+0x32 0011 0010
+0x4C 0100 1100
+```
+
+55 2 8D 29 
+```
+0x55 0101 0101
+0x02 0000 0010
+0x8D 1000 1100
+0x29 0010 1001
 ```
