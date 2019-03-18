@@ -2,7 +2,7 @@
  -  [Arduino SW](https://www.arduino.cc/en/main/software) with [stm32duino addon](https://wiki.stm32duino.com/index.php?title=Installation) (module has bootloader)
  - USB cable which can be cut for connecting module to computer
 
-# Instalation of Arduino and support for stm32(stm32duino)
+# Instalation of Arduino and support for stm32 (stm32duino)
 
  - follow instruction for your OS: [Getting Started with Arduino and Genuino products](https://www.arduino.cc/en/Guide/HomePage)
 
@@ -26,10 +26,12 @@
 
 # Connecting to computer
 
-You need to connect module to computer USB port, for this module has 4pin terminal:
+Then you need connect module to computer USB port, for this module has 4pin terminal:
 
 ![](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/Pics/20180920_154234_comments.jpg)
 
 Unfortunetlly D+ and D- are swapped so direct connection of female USB-A connector is not posible. 
 
-You can solder USB cable directly to module, or use long dupont male terminal as I use, for termporart 
+You can solder USB cable directly to module, or use long dupont male terminal for temporary connection:
+
+![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/20190313_184959.jpg)
