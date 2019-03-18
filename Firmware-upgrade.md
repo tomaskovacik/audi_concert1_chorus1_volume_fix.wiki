@@ -14,7 +14,7 @@
 
  ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/question_ard.png)
 
- - then select stm32 generic mcu: menu "Tools -> Board -> undet STM32F1 boards (stm32duino.com) select `Generic STM32F103C series`"
+ - then select stm32 generic mcu: menu "Tools -> Board -> under `STM32F1 Boards (STM32duino.com)` select `Generic STM32F103C series`"
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/arduino_select_stm32.png) 
 
