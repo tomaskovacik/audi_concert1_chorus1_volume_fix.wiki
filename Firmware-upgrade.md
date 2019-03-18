@@ -36,10 +36,14 @@ You can solder USB cable directly to module, or use long dupont male terminal fo
 
 # Uploading new firmware
 
- Connect module to computer (module can stay in radio, just disconnect radio from car wiring)
+Connect module to computer (module can stay in radio, just disconnect radio from car wiring)
 
- New device (serial port) should be created on computer, select this port for upload in arduino menu `Tools` -> `Port` -> `*DEVICE* (Maple Mini)`
+New device (serial port) should be created on computer, select this port for upload in arduino menu `Tools` -> `Port` -> `*DEVICE* (Maple Mini)`
 
 Then hit upload, second icon in menu or `Sketch` -> `Upload` or use Ctrl+U
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/arduino_upload.png)
+
+After successful upload, you can disconnect module and test it out. 
+
+If you like to revert to previous version download this source code and use same procedure.
