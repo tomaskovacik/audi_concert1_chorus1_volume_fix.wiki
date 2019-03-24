@@ -24,7 +24,7 @@
 
 # Connecting to computer
 
-Then you need connect module to computer USB port, for this module has 4pin terminal:
+Then you need connect module to computer USB port, module has 4pin terminal marked USB:
 
 ![](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/Pics/20180920_154234_comments.jpg)
 
