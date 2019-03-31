@@ -11,9 +11,11 @@ You need stlink (cheap one for 2$ from ebay will do, I try blackmagic probe on b
 
 Second option is buy bluepill from china, put bootloader for stm32duino on int, flash sketch from arduino IDE and then use  chip from bluepill board in this module. 
 
-basicaly:
+# How to connect it
 
-connect stlink SWD to module, so this pins: 5V, GND, SWDIO, SWCLK
+connect stlink SWD to module, so this pins: 5V, GND, SWDIO, SWCLK, for this purpose where are pins on right side of board:
+
+![](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/Pics/20180920_154234_comments.jpg)
 
 then you need openocd, first uninstall one installed from repository(in case using linux) apt purge openocd for example, then:
 
