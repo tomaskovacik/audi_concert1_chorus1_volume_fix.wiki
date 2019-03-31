@@ -1,3 +1,8 @@
+This howto is mentioned for these who build module with not programed STM32 chip.
+
+If you have module in car you can upgrade firmware following this [howto](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Firmware-upgrade)
+
+
 exactly as it is mentioned here credits to roger:
 
 https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Programming-an-STM32F103XXX-with-a-generic-%22ST-Link-V2%22-programmer-from-Linux
