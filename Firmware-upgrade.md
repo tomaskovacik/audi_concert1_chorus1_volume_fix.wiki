@@ -1,6 +1,6 @@
 # Requirements
  -  [Arduino SW](https://www.arduino.cc/en/main/software) with [stm32duino addon](https://wiki.stm32duino.com/index.php?title=Installation) (module has bootloader)
- - Installed [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire) (here is how to [install arduino library](https://www.arduino.cc/en/guide/libraries#toc4))
+ - Installed [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire)
  - USB cable which can be cut for connecting module to computer
 
 # Instalation of Arduino and support for stm32 (stm32duino)
@@ -8,6 +8,8 @@
  - follow instruction for your OS: [Getting Started with Arduino and Genuino products](https://www.arduino.cc/en/Guide/HomePage)
 
  - follow instruction for installing [stm32 support in arduino](https://wiki.stm32duino.com/index.php?title=Installation)
+
+ - download this and install [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire), here is [howto](https://www.arduino.cc/en/guide/libraries#toc4) do it
 
  - download current version of software from this repository, [here](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/SW/audi_volume_fix_stm32/audi_volume_fix_stm32.ino) ,save link on your computer as audi_volume_fix_stm32.ino.
 
