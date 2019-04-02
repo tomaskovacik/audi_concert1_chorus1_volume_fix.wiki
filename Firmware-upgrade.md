@@ -1,5 +1,6 @@
 # Requirements
  -  [Arduino SW](https://www.arduino.cc/en/main/software) with [stm32duino addon](https://wiki.stm32duino.com/index.php?title=Installation) (module has bootloader)
+ - Installed [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire) (here is how to [install arduino library](https://www.arduino.cc/en/guide/libraries#toc4))
  - USB cable which can be cut for connecting module to computer
 
 # Instalation of Arduino and support for stm32 (stm32duino)
