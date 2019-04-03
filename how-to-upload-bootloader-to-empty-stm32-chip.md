@@ -1,3 +1,8 @@
+This howto is mentioned for these who build module with not programed STM32 chip.
+
+If you have module in car you can upgrade firmware following this [howto](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Firmware-upgrade)
+
+
 exactly as it is mentioned here credits to roger:
 
 https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Programming-an-STM32F103XXX-with-a-generic-%22ST-Link-V2%22-programmer-from-Linux
@@ -6,9 +11,11 @@ You need stlink (cheap one for 2$ from ebay will do, I try blackmagic probe on b
 
 Second option is buy bluepill from china, put bootloader for stm32duino on int, flash sketch from arduino IDE and then use  chip from bluepill board in this module. 
 
-basicaly:
+# How to connect it
 
-connect stlink SWD to module, so this pins: 5V, GND, SWDIO, SWCLK
+connect stlink SWD to module, so this pins: 5V, GND, SWDIO, SWCLK, for this purpose where are pins on right side of board:
+
+![](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/Pics/20180920_154234_comments.jpg)
 
 then you need openocd, first uninstall one installed from repository(in case using linux) apt purge openocd for example, then:
 
