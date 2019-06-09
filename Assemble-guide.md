@@ -2,7 +2,7 @@
 
 For best contact with motorola mcu on main board of radio, inner part of PLCC socket need to be cut out. 
 
-- cut small bridges between inner and outer park using small side cutters and cutout inner big plastic part of socket:
+- cut small bridges between inner and outer part using small side cutters and cutout inner big plastic part of socket:
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/assemble1.jpg)
 
