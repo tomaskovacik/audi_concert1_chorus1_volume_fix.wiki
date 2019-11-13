@@ -1,0 +1,1 @@
+encoder: https://www.alps.com/prod/info/E/HTML/Encoder/Incremental/EC11/EC11E152U402.html
