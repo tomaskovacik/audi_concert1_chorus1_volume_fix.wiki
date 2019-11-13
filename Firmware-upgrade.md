@@ -1,5 +1,5 @@
 # Requirements
- -  [Arduino SW](https://www.arduino.cc/en/main/software) with [stm32duino addon](https://wiki.stm32duino.com/index.php?title=Installation) (module has bootloader)
+ -  [Arduino SW](https://www.arduino.cc/en/main/software) with [stm32duino addon](https://github.com/rogerclarkmelbourne/Arduino_STM32/issues/210) (module has bootloader)
  - Installed [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire)
  - USB cable which can be cut for connecting module to computer
 
@@ -7,7 +7,18 @@
 
  - follow instruction for your OS: [Getting Started with Arduino and Genuino products](https://www.arduino.cc/en/Guide/HomePage)
 
- - follow instruction for installing [stm32 support in arduino](https://wiki.stm32duino.com/index.php?title=Installation)
+ - open Arduino, then in the menu go to "File->Preferencies"
+
+![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/arduino_preferencies.png)
+
+ - in pref. dialogue click on "edit" icon next to "Aditional Board manager URLs:" and add new board manager url form stm32 support "https://dan.drown.org/stm32duino/package_STM32duino_index.json"
+
+![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/arduino_preferencies2.png)
+
+ - click [OK] in all dialogues and open board manager (menu -> Tools -> Board: "XXXXXX"-> Boards Manager (at the top of list))
+ - in Boards Manager, type into search dialoguq "stm32" and then press [Install] "STM32F1xx/GD32F1xx boards by stm32duino version xxxx.xx.xx" and hit [Close] button. 
+
+![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/arduino_preferencies3.png)
 
  - download this and install [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire), here is [howto](https://www.arduino.cc/en/guide/libraries#toc4) do it
 
@@ -17,7 +28,7 @@
 
  ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/question_ard.png)
 
- - then select stm32 generic mcu: menu `Tools` -> `Board` -> under `STM32F1 Boards (STM32duino.com)` select `Generic STM32F103C series`"
+ - then select stm32 generic mcu: menu `Tools` -> `Board: "XXXXXX" ` -> under `STM32F1 Boards (STM32duino.com)` select `Generic STM32F103C series`"
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/arduino_select_stm32.png) 
 
