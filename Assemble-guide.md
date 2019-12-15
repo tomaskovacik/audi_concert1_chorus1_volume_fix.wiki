@@ -6,17 +6,17 @@ For best contact with motorola mcu on main board of radio, inner part of PLCC so
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/assemble1.jpg)
 
-- using knife or similar tool to brake plastic bridges over metal pins, tool has to be flat, so it is supported on plastic part of socket not on springy part of pin, this will cause deformation and later bad contact with motorola mcu leading to not working unit!
+- using a knife or similar tool to break plastic bridges over metal pins, the tool has to be flat, so it is supported on plastic part of socket not on the springy part of the pins, this will cause deformation and later bad contact with motorola mcu leading to not working unit!
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/assemble2.jpg)
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/assemble3.jpg)
 
- - finished modified socket, readky to be soldered
+ - finished modified socket, ready to be soldered
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/assemble4.jpg)
 
-- start with one pin of socket, then on opposite  side solder second one, make sure pins are aligned with PCB pads.
+- start with one pin of socket, then on the opposite side solder second one, make sure the pins are aligned with PCB pads.
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/assemble5.jpg)
 
@@ -29,15 +29,15 @@ For best contact with motorola mcu on main board of radio, inner part of PLCC so
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/assemble8.jpg)
 
 - solder other smd components with your preferred method:
-  - crystals using hot-air, as they have pads only on bottom, so they are difficult to solder using soldering iron. (If you have kit from my [tindie store](https://www.tindie.com/products/tomaskovacik/volume-fix-for-audi-concert1chorus1/) crystal are already solder on PCB).
+  - crystals using hot-air, as they have pads only on the bottom, so they are difficult to solder using soldering iron. (If you have kit from my [tindie store](https://www.tindie.com/products/tomaskovacik/volume-fix-for-audi-concert1chorus1/) crystal are already solder on PCB).
   - STM32 mcu
   - resistors, capacitors, etc
-  - 2 wires for connection to TDA sound processor
+  - Two wires for connection to TDA sound processor
 
 For placement refer to assemble plan:
 
 ![](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/HW/audi_concert1_chorus1_volume_fix/assemble_plan1_0.png)
 
-Two wires for connection to TDA sound processor
+Two wires for connection to TDA sound processor (yellow and red ones)
 
 ![](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/Pics/20181003_170247.jpg)
