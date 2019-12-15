@@ -40,7 +40,7 @@ For placement refer to assemble plan:
 
 ![](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/HW/audi_concert1_chorus1_volume_fix/assemble_plan1_0.png)
 
-# Bypass I2C lines
+# Bypass of the I2C lines
 
 Two wires for connection to TDA sound processor (yellow and red ones), resistors on the position where the wires will be solders to main PCB have to be **removed**. Then solder wires to the outside pads where resistors where connected. When the module is inserted on the main MCU then the wire from lower pin (named SCL) goes to the upper outer pad on the main PCB and the wire from the upper hole named SCA goes to the lower outer pad. Do not forget resistors must be removed!
 
