@@ -36,5 +36,5 @@ For best contact with motorola mcu on main board of radio, inner part of PLCC so
 
 For placement refer to assemble plan:
 
-![](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/HW/audi_concert1_chorus1_volume_fix/assemble_plan_V1.0.png)
+![](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/HW/audi_concert1_chorus1_volume_fix/assemble_plan1_0.png)
 
