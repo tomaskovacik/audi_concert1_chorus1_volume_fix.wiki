@@ -38,3 +38,6 @@ For placement refer to assemble plan:
 
 ![](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/HW/audi_concert1_chorus1_volume_fix/assemble_plan1_0.png)
 
+Two wires for connection to TDA sound processor
+
+![](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/Pics/20181003_170247.jpg)
