@@ -20,7 +20,7 @@
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/arduino_preferencies3.png)
 
- - download this and install [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire), here is [howto](https://www.arduino.cc/en/guide/libraries#toc4) do it
+ - download and install [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire), here is [howto](https://www.arduino.cc/en/guide/libraries#toc4) do it
 
  - download current version of software from this repository, [here](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/SW/audi_volume_fix_stm32/audi_volume_fix_stm32.ino) ,save link on your computer as audi_volume_fix_stm32.ino.
 
