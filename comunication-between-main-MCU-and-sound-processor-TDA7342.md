@@ -1,7 +1,7 @@
 datasheet:
 https://www.st.com/en/automotive-infotainment-and-telematics/tda7342.html
 
-i2c comunication is described in datasheet, or into this function:
+i2c comunication is described in datasheet, or in this function:
 
 ```c
 void decode_i2c(uint8_t data[howmanybytesinpacket]) {
