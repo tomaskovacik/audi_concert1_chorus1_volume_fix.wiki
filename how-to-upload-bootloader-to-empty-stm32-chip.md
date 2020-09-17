@@ -1,4 +1,4 @@
-This howto is mentioned for these who build module with not programed STM32 chip.
+This howto is mentioned for these who build module with not programed STM32 chip and have V1 board. From revision v2 standard serial upload of bootloader is supported as serial pins are exposed to terminal: https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/stm32duino-bootloader
 
 If you have module in car you can upgrade firmware following this [howto](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Firmware-upgrade)
 
