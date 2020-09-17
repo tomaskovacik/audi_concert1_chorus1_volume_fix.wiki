@@ -18,7 +18,7 @@ Desolder two resistors marked on next picture (I tape them inside the radio, I c
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/removing_resistors.jpg)
 
-Solder two wires from the module as shown in this picture, wires are not always same colour as shown, trace wires to holes on the module. Holes are marked on the upper side of the module (SDA and SCL). The wire from SDA must go to lower pad and the wire form SCL to the upper pad, they cannot be swapped!.
+Solder two wires from the module as shown in this picture, wires are not always the same colour as shown, trace wires to holes on the module. Holes are marked on the upper side of the module (SDA and SCL). The wire from SDA must go to lower pad and the wire form SCL to the upper pad, they cannot be swapped!. This picture is with HW revision 1, pins on V2 and up are swapped so upper cable goes to upper resistor pad and so on) 
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/soldering_wires.jpg)
 
