@@ -24,7 +24,6 @@ Solder two wires from the module as shown in this picture, wires are not always 
 
 After the wires are connected, press module on Motorola MCU, the module must be installed almost all the way down to the mainboard.
 
-![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/soldering_wires2.jpg)
 
 After powering radio with 12V, LED on the module will light up, if not then module did not have 5V supply from main MCU, check voltages based on this picture.
 
