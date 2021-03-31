@@ -1,5 +1,5 @@
 # Requirements
- -  [Arduino SW](https://www.arduino.cc/en/main/software) with [stm32duino addon](https://github.com/rogerclarkmelbourne/Arduino_STM32/issues/210) (module has bootloader)
+ -  [Arduino SW](https://www.arduino.cc/en/main/software) with [stm32duino addon](https://github.com/rogerclarkmelbourne/Arduino_STM32/) (module has bootloader)
  - Installed [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire)
  - USB cable which can be cut for connecting module to computer
 
