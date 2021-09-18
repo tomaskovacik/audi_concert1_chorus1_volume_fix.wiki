@@ -14,7 +14,7 @@ Gently lift the left side of the tape deck an move it slightly to the left, expo
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/removing_tape_deck3.jpg)
 
-Desolder two resistors marked on next picture (I tape them inside the radio, I case I will need them for reverting to original state0
+Desolder two resistors marked on next picture (I tape them inside the radio, In case I will need them for reverting to original state)
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/removing_resistors.jpg)
 
