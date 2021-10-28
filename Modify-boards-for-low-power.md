@@ -21,18 +21,18 @@ There are total four version of board, look at this [article](https://github.com
 
 Fix for V1 board:
 
-![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/V1_power_fix.png)
+![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/p/V1_power_fix.png)
 
 Fix for V2 board:
 
-![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/V2_fix.jpg)
+![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/p/V2_fix.jpg)
 
 Fix for V3 board:
 
-![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/V3_fix.jpg)
+![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/p/V3_fix.jpg)
 
 Fix for V4 board:
 
-![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/V4_fix.jpg)
+![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/p/V4_fix.jpg)
 
 
