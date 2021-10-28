@@ -22,13 +22,13 @@
 
  - download and install [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire), here is [howto](https://www.arduino.cc/en/guide/libraries#toc4) do it
 
- - download current version of software from this repository, [here](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/SW/audi_volume_fix_stm32/audi_volume_fix_stm32.ino) ,save link on your computer as audi_volume_fix_stm32.ino.
+ - create directory audi_volume_fix_stm32
 
- - open audi_volume_fix_stm32.ino with arduino, arduino will ask if you like to put in folder "audi_volume_fix_stm32", hit OK
+ - download two file from [here](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/SW/audi_volume_fix_stm32/audi_volume_fix_stm32.ino) save link on your computer as audi_volume_fix_stm32.ino in directory audi_volume_fix_stm32 and [here](ihttps://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/SW/audi_volume_fix_stm32/audi_concert_panel.h) save as audi_concert_panel.h in directory audi_volume_fix_stm32
 
- ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/question_ard.png)
+ - open audi_volume_fix_stm32.ino with arduino
 
- - then select stm32 generic mcu: menu `Tools` -> `Board: "XXXXXX" ` -> under `STM32F1 Boards (STM32duino.com)` select `Generic STM32F103C series`"
+ - then select stm32 generic mcu: menu `Tools` -> `Board: "XXXXXX" ` -> under `STM32F1 Boards (Arduino_STM32)` select `Generic STM32F103C series`"
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/arduino_select_stm32.png) 
 
