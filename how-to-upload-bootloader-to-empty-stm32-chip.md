@@ -38,9 +38,41 @@ sudo make install
 for actual flashing bootloader you can use this command:
 
 ```
-openocd -f /usr/local/share/openocd/scripts/interface/stlink.cfg -f /usr/local/share/openocd/scripts/target/stm32f1x.cfg -c init -c 'reset halt' -c 'flash write_image erase ./generic_boot20_pc13.bin 0x8000000;reset run'
+openocd -f /usr/local/share/openocd/scripts/interface/stlink.cfg -f /usr/local/share/openocd/scripts/target/stm32f1x.cfg -c init -c 'reset halt' -c 'flash write_image erase ./generic_boot20_pc13_fastboot.bin 0x8000000;reset run'
 ```
 
 
 When stm32 has stm32duino bootloader flashed, connect it to USB (module has USB pins exposed) and serial device should be recognized, then use upload in arduino IDE to flash firmware for volume fix to module.
+
+Note 2021:
+
+precompiled binary files are published with some scripts used in production [here](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/tree/master/SW/bins)
+
+
+for upgrading firmware you need to run this command:
+
+```
+${HOME}/.arduino15/packages/stm32duino/tools/stm32tools/2021.5.31/linux/maple_upload ttyACM0 2 1EAF:0003 path_to_binary_file
+```
+
+
+Files for V1 and V2 boards:
+
+Firmware without debug serial support: [current_24.10.21_no_serial_HWv2.bin](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/raw/master/SW/bins/current_24.10.21_no_serial_HWv2.bin)
+Firmware without debug serial support: [current_24.10.21_with_serial_enabled_HWv2.bin](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/raw/master/SW/bins/current_24.10.21_with_serial_enabled_HWv2.bin)
+
+Files for V3 boards:
+
+Firmware without debug serial support: [current_24.10.21_no_serial_HWv3.bin](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/raw/master/SW/bins/current_24.10.21_no_serial_HWv3.bin)
+Firmware without debug serial support: [current_24.10.21_with_serial_enabled_HWv3.bin](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/raw/master/SW/bins/current_24.10.21_with_serial_enabled_HWv3.bin)
+
+Files for V4 boards:
+
+Firmware without debug serial support: [current_24.10.21_no_serial_HWv4.bin](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/raw/master/SW/bins/current_24.10.21_no_serial_HWv4.bin)
+Firmware without debug serial support: [current_24.10.21_with_serial_enabled_HWv4.bin](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/raw/master/SW/bins/current_24.10.21_with_serial_enabled_HWv4.bin)
+
+[How to identify which verson you have.](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Identification-of-the-module-version)
+
+
+
 
