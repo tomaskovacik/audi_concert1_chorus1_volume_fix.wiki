@@ -9,22 +9,30 @@ this mode can be split into 2 main steps:
 
 # SW upgrade
 
-The first step is to change the bootloader for fastboot version which does not wait three seconds after reset to run user code instead, it starts it almost immediately. The first step is to connect the [STlink programmer](https://www.aliexpress.com/item/32887597480.html) to the module. The module has four exposed pins on one side which are marked JLINK. Pin description is on the next picture, connect pins to the corresponding pin on the STLIK. 
+The first step is to change the bootloader for fastboot version which does not wait three seconds after reset to run user code instead, it starts it almost immediately. Follow instruction on [this](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/how-to-upload-bootloader-to-empty-stm32-chip) page to upload bootloader to your module.
+
+The second step is to re-upload SW to module, folow this [link](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Firmware-upgrade) instraction how to connect and compile your own firmware, or you can used precompiled binaries, links to these plus how-to do that, is on same page.
+
+
+# HW modification
+
+There are total four version of board, look at this [article](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Identification-of-the-module-version) to identify version of your module.
+
+
+Fix for V1 board:
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/V1_power_fix.png)
 
+Fix for V2 board:
 
+![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/V2_fix.jpg)
 
-todo: add picture with connection
+Fix for V3 board:
 
-Then download fastboot version of bootloader from **[here](https://github.com/rogerclarkmelbourne/STM32duino-bootloader/blob/master/bootloader_only_binaries/generic_boot20_pc13_fastboot.bin)**. Then download stlink software [here](https://www.st.com/en/development-tools/stsw-link004.html) and install it.
+![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/V3_fix.jpg)
 
-Start stlink software, and follow this series of picture to burn new bootloader :
+Fix for V4 board:
 
-todo: add windows pictures
-
-if you are using Linux, you can use this [script](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/blob/master/SW/bins/flash_bootloader_stlink_fastboot.sh).
-
-
+![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/V4_fix.jpg)
 
 
