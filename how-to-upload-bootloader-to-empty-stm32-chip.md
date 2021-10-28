@@ -1,15 +1,15 @@
-This howto is mentioned for these who build module with not programed STM32 chip and have V1 board. From revision v2 standard serial upload of bootloader is supported as serial pins are exposed to terminal: https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/stm32duino-bootloader
+This howto is mentioned for those who build modules with empty STM32 chip and have V1 board. From revision v2 upwards standard serial upload of the bootloader is supported as serial pins are exposed on the module: https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/stm32duino-bootloader
 
-If you have module in car you can upgrade firmware following this [howto](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Firmware-upgrade)
+If you have the module in the car you can upgrade the firmware by following this [howto](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Firmware-upgrade)
 
 
 exactly as it is mentioned here credits to roger:
 
 https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Programming-an-STM32F103XXX-with-a-generic-%22ST-Link-V2%22-programmer-from-Linux
 
-You need stlink (cheap one for 2$ from ebay will do, I try blackmagic probe on bluepill but it did not work.... i also try changing usb ids of BMP and it did not help... so cheap stlink is way to go
+You need stlink (a cheap one for 2$ from ebay will do
 
-Second option is buy bluepill from china, put bootloader for stm32duino on int, flash sketch from arduino IDE and then use  chip from bluepill board in this module. 
+The second option is to buy bluepill from china, put the fastboot bootloader for stm32duino on int, flash sketch from Arduino IDE and then use the chip from this bluepill board in your newly build module. 
 
 # How to connect it
 
@@ -71,7 +71,7 @@ Files for V4 boards:
 Firmware without debug serial support: [current_24.10.21_no_serial_HWv4.bin](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/raw/master/SW/bins/current_24.10.21_no_serial_HWv4.bin)
 Firmware without debug serial support: [current_24.10.21_with_serial_enabled_HWv4.bin](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/raw/master/SW/bins/current_24.10.21_with_serial_enabled_HWv4.bin)
 
-[How to identify which verson you have.](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Identification-of-the-module-version)
+[How to identify which version you have.](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Identification-of-the-module-version)
 
 
 
