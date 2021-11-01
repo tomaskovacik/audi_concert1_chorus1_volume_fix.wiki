@@ -1,12 +1,24 @@
-update 2021:
-Arduino IDE supports upload using STlink, with utility stlink_upload, you found it in your arduino15 folder, more about it on official arduino site [here](https://support.arduino.cc/hc/en-us/articles/360018448279-Where-can-I-find-the-Arduino15-folder-)
+This howto is mentioned for those who build modules with empty STM32 chip and have V1 board. From revision v2 upwards standard serial upload of the bootloader is supported as serial pins are exposed on the module: https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/stm32duino-bootloader. For using serial upload you need to change solder jumpers on the module. STlink upload should works always.
 
-you can use it then like this:
-todo: add more info
+update 2021:
+
+Install Arduino and stm32duino package as in [this howto](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Firmware-upgrade).
+
+Arduino IDE supports upload of firmware using STlink, with utility stlink_upload, you found it in your arduino15 folder, more about it on official arduino site [here](https://support.arduino.cc/hc/en-us/articles/360018448279-Where-can-I-find-the-Arduino15-folder-)
+
+you can use it then like this (2021.5.31 is installed version)
+for linux:
 
 ```
 ~/.arduino15/packages/stm32duino/tools/stm32tools/2021.5.31/linux/stlink_upload ./generic_boot20_pc13_fastboot.bin 
 ```
+
+for windows it should be something like this:
+
+```
+ C:\Users\{username}\Documents\ArduinoData\packages\stm32duino\tools\stm32tools\2021.5.31\linux\stlink_upload ./generic_boot20_pc13_fastboot.bin
+```
+
 
 ```
 USB Status [unknown]
@@ -23,8 +35,6 @@ Flash page at addr: 0x08001800 erased
 2021-11-01T17:54:36 INFO src/common.c: Starting verification of write complete
 2021-11-01T17:54:36 INFO src/common.c: Flash written and verified! jolly good!
 ```
-
-This howto is mentioned for those who build modules with empty STM32 chip and have V1 board. From revision v2 upwards standard serial upload of the bootloader is supported as serial pins are exposed on the module: https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/stm32duino-bootloader
 
 If you have the module in the car you can upgrade the firmware by following this [howto](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Firmware-upgrade)
 
