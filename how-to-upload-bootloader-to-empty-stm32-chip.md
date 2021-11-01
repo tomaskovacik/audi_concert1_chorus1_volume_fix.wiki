@@ -1,3 +1,29 @@
+update 2021:
+Arduino IDE supports upload using STlink, with utility stlink_upload, you found it in your arduino15 folder, more about it on official arduino site [here](https://support.arduino.cc/hc/en-us/articles/360018448279-Where-can-I-find-the-Arduino15-folder-)
+
+you can use it then like this:
+todo: add more info
+
+```
+~/.arduino15/packages/stm32duino/tools/stm32tools/2021.5.31/linux/stlink_upload ./generic_boot20_pc13_fastboot.bin 
+```
+
+```
+USB Status [unknown]
+2021-11-01T17:54:35 INFO src/usb.c: -- exit_dfu_mode
+2021-11-01T17:54:35 INFO src/common.c: Loading device parameters....
+2021-11-01T17:54:35 INFO src/common.c: Device connected is: F1 Medium-density device, id 0x20036410
+2021-11-01T17:54:35 INFO src/common.c: SRAM size: 0x5000 bytes (20 KiB), Flash: 0x10000 bytes (64 KiB) in pages of 1024 bytes
+2021-11-01T17:54:35 INFO src/common.c: Attempting to write 7136 (0x1be0) bytes to stm32 address: 134217728 (0x8000000)
+Flash page at addr: 0x08001800 erased
+2021-11-01T17:54:35 INFO src/common.c: Finished erasing 7 pages of 1024 (0x400) bytes
+2021-11-01T17:54:35 INFO src/common.c: Starting Flash write for VL/F0/F3 core id
+2021-11-01T17:54:35 INFO src/common.c: Successfully loaded flash loader in sram
+  6/6 pages written
+2021-11-01T17:54:36 INFO src/common.c: Starting verification of write complete
+2021-11-01T17:54:36 INFO src/common.c: Flash written and verified! jolly good!
+```
+
 This howto is mentioned for those who build modules with empty STM32 chip and have V1 board. From revision v2 upwards standard serial upload of the bootloader is supported as serial pins are exposed on the module: https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/stm32duino-bootloader
 
 If you have the module in the car you can upgrade the firmware by following this [howto](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Firmware-upgrade)
