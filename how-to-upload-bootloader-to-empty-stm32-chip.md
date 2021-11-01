@@ -1,12 +1,22 @@
 update 2021:
-Arduino IDE supports upload using STlink, with utility stlink_upload, you found it in your arduino15 folder, more about it on official arduino site [here](https://support.arduino.cc/hc/en-us/articles/360018448279-Where-can-I-find-the-Arduino15-folder-)
 
-you can use it then like this:
-todo: add more info
+Install Arduino and stm32duino package as in [this howto](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Firmware-upgrade).
+
+Arduino IDE supports upload of firmware using STlink, with utility stlink_upload, you found it in your arduino15 folder, more about it on official arduino site [here](https://support.arduino.cc/hc/en-us/articles/360018448279-Where-can-I-find-the-Arduino15-folder-)
+
+you can use it then like this (2021.5.31 is installed version)
+for linux:
 
 ```
 ~/.arduino15/packages/stm32duino/tools/stm32tools/2021.5.31/linux/stlink_upload ./generic_boot20_pc13_fastboot.bin 
 ```
+
+for windows it should be something like this:
+
+```
+ C:\Users\{username}\Documents\ArduinoData\packages\stm32duino\tools\stm32tools\2021.5.31\linux\stlink_upload ./generic_boot20_pc13_fastboot.bin
+```
+
 
 ```
 USB Status [unknown]
