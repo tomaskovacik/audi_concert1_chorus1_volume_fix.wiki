@@ -1,3 +1,5 @@
+This howto is mentioned for those who build modules with empty STM32 chip and have V1 board. From revision v2 upwards standard serial upload of the bootloader is supported as serial pins are exposed on the module: https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/stm32duino-bootloader. For using serial upload you need to change solder jumpers on the module. STlink upload should works always.
+
 update 2021:
 
 Install Arduino and stm32duino package as in [this howto](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Firmware-upgrade).
@@ -33,8 +35,6 @@ Flash page at addr: 0x08001800 erased
 2021-11-01T17:54:36 INFO src/common.c: Starting verification of write complete
 2021-11-01T17:54:36 INFO src/common.c: Flash written and verified! jolly good!
 ```
-
-This howto is mentioned for those who build modules with empty STM32 chip and have V1 board. From revision v2 upwards standard serial upload of the bootloader is supported as serial pins are exposed on the module: https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/stm32duino-bootloader
 
 If you have the module in the car you can upgrade the firmware by following this [howto](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Firmware-upgrade)
 
