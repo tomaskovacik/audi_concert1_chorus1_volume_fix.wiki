@@ -30,7 +30,7 @@
 
  - then select stm32 generic mcu: menu `Tools` -> `Board: "XXXXXX" ` -> under `STM32F1 Boards (Arduino_STM32)` select `Generic STM32F103C series`"
 
-![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/arduino_select_stm32.png) 
+![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/arduino_select_stm32_new.png) 
 
  - try compile downloaded software, hit left icon  or in menu select `Sketch` -> `Verify/Compile` or use Ctrl+R. After successful compile arduino will write simple "Done compiling." and in lower status window will be no error messages, just white text, no orange text.
 
