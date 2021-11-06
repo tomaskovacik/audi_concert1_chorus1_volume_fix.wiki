@@ -1,7 +1,7 @@
 tools required:
  - soldering station + solder
  - STlinkv2, [clone will do fine](https://www.aliexpress.com/item/32887597480.html)
- - wire
+ - somen wire (for v1 board)
 
 this mode can be split into 2 main steps:
  - upgrade SW 
