@@ -82,7 +82,7 @@ When stm32 has stm32duino bootloader flashed, connect it to USB (module has USB 
 
 Note 2021:
 
-precompiled binary files are published with some scripts used in production [here](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/tree/master/SW/bins)
+precompiled binary files are published with some scripts used in production [here](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/tree/master/SW/bins) (NOTE: USB bootloader is still required!) 
 
 
 for upgrading firmware you need to run this command:
