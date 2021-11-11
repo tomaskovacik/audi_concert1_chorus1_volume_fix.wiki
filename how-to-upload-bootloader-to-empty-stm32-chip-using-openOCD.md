@@ -35,3 +35,5 @@ for actual flashing bootloader you can use this command:
 ```
 openocd -f /usr/local/share/openocd/scripts/interface/stlink.cfg -f /usr/local/share/openocd/scripts/target/stm32f1x.cfg -c init -c 'reset halt' -c 'flash write_image erase ./generic_boot20_pc13_fastboot.bin 0x8000000;reset run'
 ```
+
+or you can use stlink_upload which is provided with arduino ide: [here](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/How-to-upgrade-firmware)
