@@ -8,7 +8,7 @@ The second option is to buy bluepill from china, put the fastboot bootloader for
 
 # How to connect it
 
-connect stlink SWD to module, so this pins: 5V, GND, SWDIO, SWCLK, for this purpose where are pins on right side of board:
+connect the stlink programmer to SWD connector of the module. Connect these pins: 5V, GND, SWDIO, SWCLK. For this purpose there are pins on the right side of the board:
 
 ![](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/Pics/20180920_154234_comments.jpg)
 
