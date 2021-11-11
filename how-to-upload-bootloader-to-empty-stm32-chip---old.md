@@ -6,8 +6,9 @@ Install Arduino and stm32duino package as in [this howto](https://github.com/tom
 
 Arduino IDE supports upload of firmware using STlink, with utility stlink_upload, you found it in your arduino15 folder, more about it on official arduino site [here](https://support.arduino.cc/hc/en-us/articles/360018448279-Where-can-I-find-the-Arduino15-folder-)
 
-you can use it then like this (2021.5.31 is installed version)
-for linux:
+you can use it then like this (2021.5.31 is installed version) to upload bootloader or combined binary which includes bootloader and the firmware:
+
+uploading bootloader on linux box:
 
 ```
 ~/.arduino15/packages/stm32duino/tools/stm32tools/2021.5.31/linux/stlink_upload ./generic_boot20_pc13_fastboot.bin 
@@ -19,6 +20,7 @@ for windows it should be something like this:
  C:\Users\{username}\Documents\ArduinoData\packages\stm32duino\tools\stm32tools\2021.5.31\linux\stlink_upload ./generic_boot20_pc13_fastboot.bin
 ```
 
+then use USB cable to upload your firmware binary (not combined one!) or compile firmware in arduio and upload it from there.
 
 ```
 USB Status [unknown]
@@ -43,7 +45,7 @@ exactly as it is mentioned here credits to roger:
 
 https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Programming-an-STM32F103XXX-with-a-generic-%22ST-Link-V2%22-programmer-from-Linux
 
-You need stlink (a cheap one for 2$ from ebay will do
+You need stlink (a cheap one for few $ from ebay will do)
 
 The second option is to buy bluepill from china, put the fastboot bootloader for stm32duino on int, flash sketch from Arduino IDE and then use the chip from this bluepill board in your newly build module. 
 
@@ -78,14 +80,14 @@ openocd -f /usr/local/share/openocd/scripts/interface/stlink.cfg -f /usr/local/s
 ```
 
 
-When stm32 has stm32duino bootloader flashed, connect it to USB (module has USB pins exposed) and serial device should be recognized, then use upload in arduino IDE to flash firmware for volume fix to module.
+When stm32 has stm32duino bootloader flashed, connect it to USB (module has USB pins exposed) and the serial device should be recognized, then use upload in arduino IDE to flash firmware for volume fix to the module.
 
 Note 2021:
 
 precompiled binary files are published with some scripts used in production [here](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/tree/master/SW/bins) (NOTE: USB bootloader is still required!) 
 
 
-for upgrading firmware you need to run this command:
+for upgrading only firmware (not bootloader or combined binary) via USB you need to run this command, for this to work you must have 
 
 ```
 ${HOME}/.arduino15/packages/stm32duino/tools/stm32tools/2021.5.31/linux/maple_upload ttyACM0 2 1EAF:0003 path_to_binary_file
