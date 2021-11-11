@@ -29,10 +29,10 @@ For Linux:
 ~/.arduino15/packages/stm32duino/tools/stm32tools/2021.5.31/linux/stlink_upload ./current_no_serial_boot_stlink_HWv1-2.bin 
 ```
 
-for Windows it should be something like this:
+for Windows it should be something like this: (TODO: TEST THIS!)
 
 ```
- C:\Users\{username}\Documents\ArduinoData\packages\stm32duino\tools\stm32tools\2021.5.31\linux\stlink_upload ./current_no_serial_boot_stlink_HWv1-2.bin
+ C:\Users\{username}\Documents\ArduinoData\packages\stm32duino\tools\stm32tools\2021.5.31\linux\stlink_upload.bat ./current_no_serial_boot_stlink_HWv1-2.bin
 ```
 
 Utility stlink_upload is in your arduino15 folder, more about it on the official Arduino site [here](https://support.arduino.cc/hc/en-us/articles/360018448279-Where-can-I-find-the-Arduino15-folder-)
