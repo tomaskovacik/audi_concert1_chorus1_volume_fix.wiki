@@ -1,8 +1,10 @@
 not tested!!! do not follow!!!
 
-there are a few options for how to do it, preferred version is to use STlinkv2 [clone will do just fine](https://www.aliexpress.com/item/32887597480.html) and SWlink software from st.com, but this requires registration so I will go with Arduino, [follow this howto](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Instalation-of-Arduino-and-support-for-stm32-(stm32duino)) and install Arduino and stm32 support into it
+there are a few options for how to do it, preferred version is to use STlinkv2 [clone will do just fine](https://www.aliexpress.com/item/32887597480.html) and SWlink software from st.com, but this requires registration so I will go with Arduino, [follow this howto](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Instalation-of-Arduino-and-support-for-stm32-(stm32duino)) and install Arduino and stm32 support into it. 
 
 then you need the binary file of the firmware. In this how-to I will use combined binaries which includes bootloader and also main firmware for simplicity, there is an option to upload only the bootloader, in case of the empty chip, or if your board was sold to you before 09.2021, where I switched to using fastboot bootloader, which solves a lot of problems.
+
+If you buy your module after 09.2021 then you have fastboot version of the bootloader and you can use just USB cable to upgrade firmware, you can use this approach also if you do not want to upgrade bootloader
 
 The first step is to identify which version of the board you have, This [article](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Identification-of-the-module-version) helps you with it. 
 
