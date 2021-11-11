@@ -6,7 +6,7 @@ You need stlink (a cheap one for few $ from ebay will do)
 
 The second option is to buy bluepill from china, put the fastboot bootloader for stm32duino on int, flash sketch from Arduino IDE and then use the chip from this bluepill board in your newly build module. 
 
-# How to connect it
+# How to connect STlikv2 programer to boards
 
 connect the stlink programmer to SWD connector of the module. Connect these pins: 5V, GND, SWDIO, SWCLK. For this purpose there are pins on the right side of the board:
 
