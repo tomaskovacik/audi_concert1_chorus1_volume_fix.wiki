@@ -9,6 +9,8 @@ this mode can be split into 2 main steps:
 
 # SW upgrade
 
+todo add link after test of this photo: [follow this how to](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/How-to-upgrade-firmware)
+
 The first step is to change the bootloader for fastboot version which does not wait three seconds after reset to run user code instead, it starts it almost immediately. Follow instructions on [this](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/how-to-upload-bootloader-to-empty-stm32-chip) page to upload the bootloader to your module.
 
 The next step is to re-upload SW to the module, follow this [link](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Firmware-upgrade) with instructions on how to connect and compile your own firmware, or you can use precompiled binaries, links to these binaries plus how to do that, is on the same page.
