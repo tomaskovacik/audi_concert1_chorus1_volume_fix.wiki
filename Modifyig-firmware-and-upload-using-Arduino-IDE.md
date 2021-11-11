@@ -5,7 +5,7 @@
 
 # Instalation of Arduino and support for stm32 (stm32duino)
 
- - install Arduino ide + stm32 support following this [how-to](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Instalation-of-Arduino-and-support-for-stm32-(stm32duino)
+ - install Arduino ide + stm32 support following this [how-to](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Instalation-of-Arduino-and-support-for-stm32-(stm32duino))
 
  - download and install [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire), here is [howto](https://www.arduino.cc/en/guide/libraries#toc4) do it
 
