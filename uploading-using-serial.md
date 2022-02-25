@@ -1,14 +1,15 @@
 work in progress
 
-set solder jumpers based on this picture (boot0 set to 1, boot1 set to 0)
+set solder jumpers based on this picture (boot0 set to 1, boot1 set to 0):
 
-TODO: add picture
+![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/pics/serial_boot_pins_setup.jpg)
 
-connect serial adapter (3v3 must have the serious current capability, cp2102 3v3 output is not adequate)
-then upload using this command, 
+connect serial adapter (3v3 must have the serious current capability, cp2102 3v3 output is not adequate, or you can use 5V output of adapter and connect it to appropriate pin in place of the USB connector)
+
+then upload the latest firmware using this command:
 
 ```
-${HOME}/.arduino15/packages/stm32duino/tools/stm32tools/2021.5.31/linux/stm32flash/stm32flash -w ./current_serial1_nousb_st32f104c6t6_HWv3.bin -v -g 0x0 /dev/ttyUSB0 
+${HOME}/.arduino15/packages/stm32duino/tools/stm32tools/2021.5.31/linux/stm32flash/stm32flash -w ./current_serial1_nousb_st32f104c6t6_HWv3.bin /dev/ttyUSB0 
 stm32flash Arduino_STM32_0.9
 
 http://github.com/rogerclarkmelbourne/arduino_stm32
@@ -29,3 +30,4 @@ Wrote and verified address 0x08007e30 (100.00%) Done.
 
 Starting execution at address 0x08000000... done.
 ```
+latest firmware are [here](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/tree/master/SW/bins), archive [here](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/tree/master/SW/bins/old)
