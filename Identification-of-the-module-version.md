@@ -48,7 +48,7 @@ Hardware version 4 has on top these markings:
  - text on the bottom "AUDI concert1 chorus 1 volume fix v4.0" in the middle of the PLCC socket
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/p/V4_top.jpg)
-Version 2, top side with notes
+Version 4, top side with notes
 
 ![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/p/V4_bottom.jpg)
-Version 2, bottom side
+Version 4, bottom side
