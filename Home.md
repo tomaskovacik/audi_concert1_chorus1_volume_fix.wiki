@@ -1,9 +1,10 @@
 * [Installation](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Installation)
+* [How to modify boards for low power (only before HW v5)](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Modify-boards-for-low-power)
+* [How to identify HW version of your module](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Identification-of-the-module-version)
 * [comunication between main MCU and sound processor TDA7342](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/comunication-between-main-MCU-and-sound-processor-TDA7342)
-* [how to upload bootloader to empty stm32 chip](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/how-to-upload-bootloader-to-empty-stm32-chip)
 * [comunication between front panel and main MCU](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/comunication-between-front-panel-and-main-MCU)
 * [comunication between main MCU and slave MCU](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/comunication-between-main-MCU-and-slave-MCU)
-* [how to upgrade firmware](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Firmware-upgrade)
+* [how to upgrade firmware](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/How-to-upgrade-firmware)
 * [copy of rusian article about volume problem](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Problem-of-Some-AUDI-Chorus-and-AUDI-Concert-Autoradio-Models,-or-%22Delayed-Action-Mine%22-from-Blaupunkt-Company)
-* [Assemble guide](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Assemble-guide)
+* [Kit assemble guide](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Assemble-guide)
 
