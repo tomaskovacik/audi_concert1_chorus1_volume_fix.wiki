@@ -1,23 +1,25 @@
 # Requirements
- -  [Arduino SW](https://www.arduino.cc/en/main/software) with [stm32duino addon](https://github.com/rogerclarkmelbourne/Arduino_STM32/) (module has bootloader)
- - Installed [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire)
- - USB cable which can be cut for connecting module to computer
+ - [Arduino IDE](https://www.arduino.cc/en/main/software) with the [official STMicroelectronics STM32 core](https://github.com/stm32duino/Arduino_Core_STM32) (version 2.12+)
+ - [FlexWire](https://github.com/felias-fogg/FlexWire) library installed in Arduino
+ - ST-Link v2 programmer (clone works fine) connected via SWD
 
-# Instalation of Arduino and support for stm32 (stm32duino)
+# Installation of Arduino and STM32 support
 
- - install Arduino ide + stm32 support following this [how-to](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Instalation-of-Arduino-and-support-for-stm32-(stm32duino))
+ - Install Arduino IDE and the official STM32 core following this [how-to](https://github.com/tomaskovacik/audi_concert1_chorus1_volume_fix/wiki/Instalation-of-Arduino-and-support-for-stm32-(stm32duino))
 
- - download and install [SlowSoftWire](https://github.com/felias-fogg/SlowSoftWire), here is [howto](https://www.arduino.cc/en/guide/libraries#toc4) do it
+ - Install the **FlexWire** library: **Tools → Manage Libraries**, search for **FlexWire** and install it
 
- - create directory audi_volume_fix_stm32
+ - Download the firmware files from the repository:
+   - [audi_volume_fix_stm32.ino](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/SW/audi_volume_fix_stm32/audi_volume_fix_stm32.ino)
+   - [audi_concert_panel.h](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/SW/audi_volume_fix_stm32/audi_concert_panel.h)
 
- - download two file from [here](https://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/SW/audi_volume_fix_stm32/audi_volume_fix_stm32.ino) save link on your computer as audi_volume_fix_stm32.ino in directory audi_volume_fix_stm32 and [here](ihttps://raw.githubusercontent.com/tomaskovacik/audi_concert1_chorus1_volume_fix/master/SW/audi_volume_fix_stm32/audi_concert_panel.h) save as audi_concert_panel.h in directory audi_volume_fix_stm32
+   Save both into a directory called `audi_volume_fix_stm32` and open the `.ino` file in Arduino IDE.
 
- - open audi_volume_fix_stm32.ino with arduino
+ - Select the correct board: **Tools → Board → STM32 MCU based boards → Generic STM32F1 series**
 
- - then select stm32 generic mcu: menu `Tools` -> `Board: "XXXXXX" ` -> under `STM32F1 Boards (Arduino_STM32)` select `Generic STM32F103C series`"
+ - Set the board part number: **Tools → Board part number → BluePill F103C6**
 
-![](https://raw.githubusercontent.com/wiki/tomaskovacik/audi_concert1_chorus1_volume_fix/arduino_select_stm32_new.png) 
+ - Set the upload method: **Tools → Upload method → STM32CubeProgrammer (SWD)** or use `make upload` from the command line (OpenOCD)
 
  - try compile downloaded software, hit left icon  or in menu select `Sketch` -> `Verify/Compile` or use Ctrl+R. After successful compile arduino will write simple "Done compiling." and in lower status window will be no error messages, just white text, no orange text.
 
